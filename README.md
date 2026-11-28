@@ -6,8 +6,8 @@ berechnet und ein `<meta http-equiv="Content-Security-Policy">` in die Datei ges
 nur diese Hashes, `connect-src` nur für die übergebenen Ursprünge (keine → `'none'`). Der Browser selbst
 verweigert dann jede Netzverbindung, jedes fremde Skript und `eval`, was der Code auch tut.
 
-**Stand: 0.0.1, Entwurf.** Liegt vorläufig als Unterverzeichnis im Repo `Zeiterfassung`, wird in ein eigenes
-Repo herausgelöst (`HERAUSLOESEN.md`). Nicht auf npm, nicht getaggt. Nur ein Bauwerkzeug (Node, kein Netz);
+**Stand: 0.0.1, Entwurf, nicht sicherheitsgeprüft** (`SECURITY.md`). Entstanden im Repo `Zeiterfassung`, seit
+2026-11-28 ein eigenes Repo (mit Verlauf). Nicht auf npm, nicht getaggt. Nur ein Bauwerkzeug (Node, kein Netz);
 die Wirkung im Browser (keine Verstöße zur Laufzeit) muss die jeweilige App selbst von Hand prüfen.
 
 ## Benutzen
