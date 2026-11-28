@@ -21,6 +21,7 @@ identical); the app does **not** use it yet. Own repository since 2026-11-28, ex
 
 ## Key rules
 
+- **Branches (workspace rule, 2026-11-28):** own branch from `test` → pull request into `test` (check „Tests“ green) → Tobias tries that state and says so → pull request `test` into `main`. Nothing else goes into `main`; merges on Tobias' word.
 - **Public repo (AGPLv3 + commercial):** no private project names, no real data, no credentials. Only
   `Zeiterfassung` and `Lohnarchiv` (both public) may be named.
 - **The default policy stays exactly as `Zeiterfassung` has it** (`cspFor`); a change is a change for every app.
